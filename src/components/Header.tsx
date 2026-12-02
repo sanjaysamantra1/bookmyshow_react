@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useAuth, useCity, useSearch } from "../context/AppContext";
 import "./header.css";
+
 export default function Header() {
   const auth = useAuth(),
     city = useCity(),
